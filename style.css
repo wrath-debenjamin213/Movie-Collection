@@ -1,0 +1,64 @@
+body{
+    font-family: monospace;
+    background-color: #313131;
+    color: whitesmoke;
+    font-size: medium;
+    text-align: center;
+}
+
+p{
+    font-size: larger;
+}
+
+form{
+    font-size: large;
+    margin-top: 20px;
+}
+
+form input{
+    padding:2px;
+}
+
+form option{
+    padding:3px;
+    font-size: larger;
+}
+
+button{
+    background-color: rgb(30, 39, 36);
+    color:yellow;
+    padding:12px;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-radius: 3px;
+    border:none;
+
+}
+
+table{
+    text-align: center;
+    border:1px solid red;
+    border:none;
+    font-size: larger;
+    width: 100%;
+}
+
+table td{
+    background-color: black;
+    color:rgb(242, 255, 59);
+    border:none;
+    font-size: larger;
+  
+}
+
+table th{
+    background-color: black;
+    color:rgb(95, 255, 59);
+    border:none;
+    font-size: larger;
+  
+}
+
+table tr{
+    background-color: black;
+}

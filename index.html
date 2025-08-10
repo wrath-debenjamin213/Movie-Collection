@@ -1,0 +1,76 @@
+<!--Creating a simple form based crud app being able to add movie name , their genre and the year they were released in too and then display them in the form of a table after they are gone through some checks and stuff-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>🎥My Movie List ☕</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="movie_bluff.jpg">
+    </head>
+
+    <body>
+        <!--Main body of the webpage-->
+        <header>
+            <h1>🔥MOVIE LIST MAKER🔥</h1>
+            <p>🎥Make your list of movies that have had an impact on your life and for the memories and legacy. Good films do change your life for good and it is often a good practice to keep track of these little things . So go ahead and try making one of your own movie library! ☕</p>
+
+            <img src="movie_bluff.jpg"  width = "400px" height = "300px" alt="Movie Poster collage">
+
+        </header>
+
+        <main>
+            <!--it is here we will be adding the form-->
+            <form>
+                <p>
+                <label for="movie_name">Movie Name 🟡</label>
+                <input type="text" id = "movie_name">
+                </p>
+                
+                <p>
+                    <label for="movie_genre">Movie Genre 🟡</label>
+                    <select name="movie_genre" id="movie_genre">
+                        <option value="horror">Horror</option>
+                        <option value="thriller">Thriller</option>
+                        <option value="romance">Romance</option>
+                        <option value="comedy">Comedy</option>
+                        <option value="crime">Crime</option>
+                        <option value="feelGood">Feel Good</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="movie_year">Movie Year 🟡</label>
+                    <input type="text" id = "movie_year">
+                </p>
+
+                <p>
+                    <button id = "add_button">ADD</button>
+                </p>
+
+                <p id="result_message"></p>
+
+            </form>
+
+            <!--Adding a table beneath the form-->
+            <h2>🔥 MOVIE COLLECTIONS 🎥</h2>
+
+            <table id = "table_movies">
+                <tr>
+                    <th>Movie</th>
+                    <th>Genre</th>
+                    <th>Year</th>
+                </tr>
+
+
+                <!--Here we will be adding the table rows.-->
+
+            </table>
+
+
+        </main>
+
+
+    </body>
+    <script src = "script.js"></script>
+</html>
